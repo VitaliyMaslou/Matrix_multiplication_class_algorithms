@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Matrix_multiplication_class_algorithms/Matrix_multiplication_class_algorithms.vcxproj" Id="65745d0c-42cd-4a0b-abea-a60bfe5f5f02" />
+</Solution>
